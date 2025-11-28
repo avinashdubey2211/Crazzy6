@@ -1,13 +1,3 @@
-// import React from 'react'
-
-// const Best_Selling = () => {
-//   return (
-//     <div>Best_Selling</div>
-//   )
-// }
-
-// export default Best_Selling
-
 
 import React from "react";
 import { FaStar } from "react-icons/fa";

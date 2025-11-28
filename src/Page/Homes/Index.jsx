@@ -21,6 +21,13 @@ import Best_Selling from "../../Pages/DressMatrial/Best_Selling";
 import Login1 from "../../Pages/Login1/Login1";
 import Header4 from "../../Shared/Header4/header4"
 import Cutton_Silk_Sarees from "../../Pages/Cutton_Silk_Sarees/Cutton_Silk_Sarees";
+import Dupattas from "../../Pages/ Dupattas/ Dupattas";
+import Dress from "../../Pages/Dress/Dress";
+import SoftAiryComfortable from "../../Pages/SoftAiryComfortable/SoftAiryComfortable";
+import EternalBanarasee from "../../Pages/EternalBanarasee/EternalBanarasee";
+import DressMaterialUnder2500 from "../../Pages/ DressMaterialUnder2500/ DressMaterialUnder2500.jsx";
+import NewArrivals from "../../Pages/NewArrivals/NewArrivals.jsx";
+import SellingBanarsee from "../../Pages/BestSellingBanarsee/SellingBanarsee.jsx";
 const Index = () => {
   return (
     <>
@@ -44,7 +51,15 @@ const Index = () => {
       <Best_Selling />
       <Cutton_Silk_Sarees/>
       <Login1 />
-     <Header4/>
+      <Header4 />
+      <Dupattas />
+      <Dress />
+      <SoftAiryComfortable />
+      <EternalBanarasee />
+      <DressMaterialUnder2500 />
+      <NewArrivals />
+      <SellingBanarsee/>
+      
     </>
   );
 };
